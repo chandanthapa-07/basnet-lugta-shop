@@ -1,0 +1,50 @@
+{
+  "name": "basnet-lugta-shop",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "create-owner": "npx tsx scripts/create-owner.ts",
+    "fix-owner": "npx tsx scripts/fix-owner.ts",
+    "init-owner": "npx tsx scripts/init-owner.ts",
+    "seed-products": "node --experimental-strip-types scripts/seed-products.ts",
+    "inspect-products": "node --experimental-strip-types scripts/inspect-products.ts"
+  },
+  "dependencies": {
+    "@payloadcms/db-sqlite": "^3.93.0",
+    "@payloadcms/next": "^3.93.0",
+    "@supabase/server": "^1.9.2",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "13.2.0",
+    "next": "^16.4.6",
+    "next-auth": "^4.24.15",
+    "nodemailer": "^7.0.13",
+    "payload": "^3.93.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-hook-form": "^7.91.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/turbopack": "^4",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.3",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "allowScripts": {
+    "esbuild@0.18.20": true,
+    "esbuild@0.25.12": true,
+    "esbuild@0.28.2": true,
+    "unrs-resolver@1.12.2": true,
+    "better-sqlite3": false
+  }
+}
